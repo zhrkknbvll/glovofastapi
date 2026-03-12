@@ -17,7 +17,8 @@ glovo_app.include_router(orders.order_router)
 glovo_app.include_router(courier_product.courier_router)
 glovo_app.include_router(review.review_router)
 glovo_app.include_router(auth.auth_router)
-setup_admin(glovo_app)
+setup_admin(glovo_app)d
+
 
 
 
